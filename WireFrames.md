@@ -1,1 +1,1 @@
-WireFrames - Figma
+Figma
