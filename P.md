@@ -1,1 +1,0 @@
-Welcome to our GitWiki for IntroMobile Group 6!
