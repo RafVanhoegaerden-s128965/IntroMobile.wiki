@@ -13,9 +13,9 @@ Use Case features (questions):
 + Notificaties
 + OpenStreetMap API gebruiken
 
-Figma: </br>
+Figma:
 https://www.figma.com/file/t4lwG3JAwKi1Ymc0GwIF9A/Wireframes?node-id=0-1&t=78XjJpqNViVHDHJd-0
 
 ## 29/3
-As-Is: </br>
+As-Is: <br />
 To-Be:
